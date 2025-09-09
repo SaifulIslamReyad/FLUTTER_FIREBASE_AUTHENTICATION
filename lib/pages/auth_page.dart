@@ -1,0 +1,26 @@
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/material.dart';
+import 'package:notice_and_routine/pages/home_page.dart';
+import 'package:notice_and_routine/pages/login_or_register.dart';
+
+class AuthPage extends StatelessWidget {
+  const AuthPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: StreamBuilder<User?>(
+          stream: FirebaseAuth.instance.authStateChanges(),
+          builder: (context, snapshot) {
+            // User is logged in
+            if (snapshot.hasData) {
+              return HomePage();
+            }
+            // User not logged in/Not registered
+            else {
+              return LoginOrRegister();
+            }
+          }),
+    );
+  }
+}

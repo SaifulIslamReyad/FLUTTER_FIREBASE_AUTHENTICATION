@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "328526443107",
+    "project_id": "notice-and-routine",
+    "storage_bucket": "notice-and-routine.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328526443107:android:17330dfb2885229409be56",
+        "android_client_info": {
+          "package_name": "com.notice.routine"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "328526443107-rvl0o08jm9jlmmftfa6hv4arbajncddv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOIzMaT8uX-hOyO3yHiU6PZJ6srt6HONI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "328526443107-rvl0o08jm9jlmmftfa6hv4arbajncddv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "328526443107-tp2dlt7okfcskig55cqjhlke4v2lk0ki.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.notice.routine"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
